@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Kamilly 🍃</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#eef3ea;--bg2:#dfe8da;--card:#fafaf7;--text:#435047;--accent:#7f9b7a;--border:#b8c8b3;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+background:linear-gradient(180deg,#edf5ea 0%,#dde8d8 40%,#d3dfcf 100%);
+font-family:'Inter',sans-serif;color:var(--text);overflow-x:hidden;
+}
+.leaf{position:fixed;top:-100px;pointer-events:none;opacity:.45;z-index:1;animation:leafFall linear infinite}
+@keyframes leafFall{
+0%{transform:translateY(-100px) translateX(0) rotate(0)}
+25%{transform:translateY(25vh) translateX(30px) rotate(90deg)}
+50%{transform:translateY(50vh) translateX(-20px) rotate(180deg)}
+75%{transform:translateY(75vh) translateX(25px) rotate(270deg)}
+100%{transform:translateY(120vh) translateX(-15px) rotate(360deg)}
+}
+.hero{min-height:100vh;display:flex;justify-content:center;align-items:center;text-align:center;padding:30px;position:relative;z-index:2}
+.hero-content{max-width:500px}
+.hero-icon{font-size:55px;animation:pulse 4s infinite ease-in-out}
+@keyframes pulse{50%{transform:translateY(-10px)}}
+.hero h1{font-family:'Noto Serif KR',serif;font-size:3rem;margin:20px 0}
+.hero p{line-height:1.9}
+.btn{border:none;cursor:pointer;background:#fff;color:var(--text);padding:14px 24px;border-radius:999px;border:2px solid var(--border);margin:8px;font-size:15px}
+.section{max-width:700px;margin:auto;padding:80px 20px;position:relative;z-index:2}
+.title{text-align:center;font-family:'Noto Serif KR',serif;font-size:2rem;margin-bottom:35px}
+.frame{
+background:rgba(255,255,255,.85);backdrop-filter:blur(10px);
+border:2px solid rgba(184,200,179,.8);border-radius:28px;padding:35px;
+box-shadow:0 15px 40px rgba(0,0,0,.07);position:relative
+}
+.frame:before{content:"❀";position:absolute;top:-15px;left:25px;background:#fafaf7;padding:0 10px;color:var(--accent)}
+.letter{line-height:2}
+.photo{margin-bottom:35px}
+.photo img{width:100%;display:block;border-radius:22px;box-shadow:0 20px 40px rgba(0,0,0,.15);transition:.5s}
+.photo img:hover{transform:scale(1.03)}
+.caption{text-align:center;margin-top:15px;font-family:'Noto Serif KR',serif}
+.cards{display:flex;flex-direction:column;gap:16px}
+.card{background:var(--card);border:2px solid var(--border);border-radius:18px;padding:22px}
+.fade-up{opacity:0;transform:translateY(40px);transition:all 1s ease}
+.fade-up.show{opacity:1;transform:translateY(0)}
+.final{text-align:center}
+.final-text{font-family:'Noto Serif KR',serif;line-height:2;font-size:1.3rem}
+.signature{margin-top:25px;color:var(--accent)}
+audio{display:none}
+</style>
+</head>
+<body>
+<audio id="musica" loop><source src="musica.mp3" type="audio/mpeg"></audio>
+
+<section class="hero">
+<div class="hero-content">
+<div class="hero-icon">🌿</div>
+<h1>Kamilly</h1>
+<p>Uma pequena coleção<br>de coisas que me fazem<br>pensar em você.</p>
+<div>
+<button class="btn" onclick="document.getElementById('musica').play()">🎵 Tocar Música</button>
+<a href="#carta"><button class="btn">Entrar</button></a>
+</div>
+</div>
+</section>
+
+<section class="section" id="carta">
+<h2 class="title">Carta para você</h2>
+<div class="frame fade-up">
+<div class="letter">
+<p>Eu não sei exatamente quando isso aconteceu.</p><br>
+<p>Talvez tenha sido durante alguma conversa aleatória. Talvez em algum momento em que você me fez rir sem perceber. Ou talvez tenha sido aos poucos.</p><br>
+<p>O que eu sei é que, em pouco tempo, você conseguiu se tornar uma das partes mais bonitas da minha rotina.</p><br>
+<p>E toda vez que vejo uma mensagem sua, meu dia fica um pouco melhor.</p><br>
+<p>Não é sobre o tempo. É sobre o quanto alguém consegue fazer esse tempo valer a pena.</p>
+</div></div>
+</section>
+
+<section class="section">
+<h2 class="title">Momentos</h2>
+<div class="photo fade-up"><img src="nos.jpeg"><div class="caption">Nosso cantinho favorito</div></div>
+<div class="photo fade-up"><img src="ela1.jpeg"><div class="caption">Ela sendo ela</div></div>
+<div class="photo fade-up"><img src="ela2.jpg"><div class="caption">Minha foto favorita dela</div></div>
+</section>
+
+<section class="section">
+<h2 class="title">Pequenas Coisas</h2>
+<div class="cards">
+<div class="card fade-up"><h3>☁️ Seu jeito</h3><p>Como você consegue deixar tudo mais leve.</p></div>
+<div class="card fade-up"><h3>👀 Seu olhar</h3><p>Uma das primeiras coisas que chamaram minha atenção.</p></div>
+<div class="card fade-up"><h3>😅 Seu humor duvidoso</h3><p>Mesmo quando a piada é ruim, eu acabo rindo.</p></div>
+<div class="card fade-up"><h3>✨ Você</h3><p>Porque ser você já é motivo suficiente.</p></div>
+</div>
+</section>
+
+<section class="section final">
+<div class="frame fade-up">
+<div class="final-text">
+Existem pessoas que entram na nossa vida devagar.<br><br>
+E existem pessoas que, mesmo chegando há pouco tempo, fazem parecer que sempre estiveram ali.<br><br>
+Você é uma delas.
+</div>
+<div class="signature">— Nathan 🍃</div>
+</div>
+</section>
+
+<script>
+const folhas=["🍃","🍃","🍃","🌿","🌿","🍂"];
+for(let i=0;i<40;i++){
+const f=document.createElement("div");
+f.className="leaf";
+f.innerHTML=folhas[Math.floor(Math.random()*folhas.length)];
+f.style.left=Math.random()*100+"vw";
+f.style.fontSize=(12+Math.random()*22)+"px";
+f.style.animationDuration=(12+Math.random()*18)+"s";
+f.style.animationDelay=Math.random()*15+"s";
+document.body.appendChild(f);
+}
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add("show")})
+});
+document.querySelectorAll('.fade-up').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
